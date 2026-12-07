@@ -1,0 +1,11 @@
+{
+  "seeded": 1,
+  "seed": 42,
+  "facilities": 12,
+  "medicines": 24,
+  "tracked_pairs": 186,
+  "batches": 319,
+  "consumption_records": 18600,
+  "history_days": 100,
+  "is_simulated_data": true
+}
