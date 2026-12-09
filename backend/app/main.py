@@ -1,4 +1,4 @@
-from contextlib import asynccontextmanager
+﻿from contextlib import asynccontextmanager
 import logging
 
 from fastapi import FastAPI, Request, status
@@ -84,4 +84,5 @@ def create_app(seed_on_startup: bool = True) -> FastAPI:
     return app
 
 
-app = create_app()
+app = create_app(seed_on_startup=get_settings().ENVIRONMENT.lower() != "production")
+
